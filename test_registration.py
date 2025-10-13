@@ -7,6 +7,8 @@ Run this script to test the registration process
 import frappe
 from frappe import _
 
+import utils.transport
+import utils.session
 def test_company_registration():
 	"""Test the company registration process"""
 	
